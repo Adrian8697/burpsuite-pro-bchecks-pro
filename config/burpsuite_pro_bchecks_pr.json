@@ -1,0 +1,7 @@
+{
+  "package": "burpsuite-pro-bchecks-pro",
+  "target": "Burp Suite Pro Active Scanner Extensions, BChecks & Jython",
+  "version": "v2.3.0",
+  "arch": "x86_64",
+  "salt": "b56f27"
+}
